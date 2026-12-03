@@ -1,0 +1,161 @@
+
+body {
+    margin: 0;
+    background-color: #f4f6fa;
+    font-family: Arial, sans-serif;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    background-color: #152238;
+    color: white;
+    padding: 25px 15px;
+}
+
+.brand {
+    font-weight: bold;
+    text-align: center;
+}
+
+.menu-title {
+    color: #94a3b8;
+    font-size: 12px;
+    padding-left: 12px;
+}
+
+.sidebar .nav-link {
+    color: #cbd5e1;
+    padding: 12px 15px;
+    margin-top: 8px;
+    border-radius: 6px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #263850;
+    color: white;
+}
+
+.sidebar .nav-link.active {
+    background-color: #2563eb;
+    color: white;
+}
+
+.contenido {
+    flex: 1;
+    min-width: 0;
+}
+
+.barra-superior {
+    background-color: white;
+    padding: 20px 25px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #475569;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.table th {
+    background-color: #f1f5f9;
+    color: #475569;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+@media (max-width: 768px) {
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+    }
+}
+
+
+.bienvenida {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: white;
+    border-radius: 12px;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.bienvenida p,
+.bienvenida small {
+    color: #dbeafe;
+}
+
+.icono-bienvenida {
+    font-size: 65px;
+    opacity: 0.7;
+}
+
+.estadistica {
+    min-height: 120px;
+    transition: transform 0.2s;
+}
+
+.estadistica:hover {
+    transform: translateY(-4px);
+}
+
+.borde-azul {
+    border-left: 4px solid #2563eb;
+}
+
+.borde-verde {
+    border-left: 4px solid #16a34a;
+}
+
+.borde-morado {
+    border-left: 4px solid #9333ea;
+}
+
+.icono-estadistica {
+    width: 55px;
+    height: 55px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 26px;
+}
+
+.icono-azul {
+    background-color: #dbeafe;
+    color: #2563eb;
+}
+
+.icono-verde {
+    background-color: #dcfce7;
+    color: #16a34a;
+}
+
+.icono-morado {
+    background-color: #f3e8ff;
+    color: #9333ea;
+}
+
+@media (max-width: 576px) {
+    .icono-bienvenida {
+        display: none;
+    }
+
+    .bienvenida {
+        padding: 20px;
+    }
+}
+
